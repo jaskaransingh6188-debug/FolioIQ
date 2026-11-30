@@ -1,0 +1,53 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+*.db
+.env
+
+# FolioIQ - Python dependencies
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+.vite/
+
+# Private investor data
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+investor_intelligence_workspaces/
+investor_intelligence_accounts*
+/backend/investor_intelligence
+
+# Generated market cache
+market_directory_cache.json
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Previous versions and backups
+folioiq-backup-*/
+Apply-FolioIQ-*.ps1
+README-*.md
+*.zip
+*.bak
+*.log
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

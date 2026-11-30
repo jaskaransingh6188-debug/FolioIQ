@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+investor_intelligence.db
+.venv/
